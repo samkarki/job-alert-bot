@@ -54,5 +54,5 @@ jobs:
           for i in 1 2 3 4 5; do
             git pull --rebase origin main && git push && exit 0
             echo "Push failed, retry $i"; sleep $((i * 10))
-        done
-        exit 1
+          done
+          exit 1
